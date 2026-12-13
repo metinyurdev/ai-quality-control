@@ -2,6 +2,8 @@
 
 Bu proje; optik lens grupları, termal kamera modülleri ve gözetleme ünitelerinin son kalite kontrol süreçlerinde görsel kusur tespiti, insan döngülü (Human-in-the-Loop) doğrulama ve ERP uyumlu dijital kayıt oluşturma amacıyla geliştirilmiş bir PoC (Proof of Concept) uygulamasıdır.
 
+- **Canlı Uygulama (Live Demo):** https://ai-quality-control-1.onrender.com
+
 ## Mimari ve Teknoloji Yığını
 - **Backend:** Python 3.13, FastAPI, Uvicorn
 - **Yapay Zeka Motoru:** Google Gemini Vision API (`gemini-2.5-flash` birincil, `gemini-2.0-flash` yedekli yapılandırılmış JSON şema çıktısı)
