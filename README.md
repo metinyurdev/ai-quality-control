@@ -1,9 +1,9 @@
-# 3E Elektro Optik Sistemler — AI Destekli Görsel Kalite Kontrol PoC
+# AI Destekli Görsel Kalite Kontrol PoC
 
 Bu proje; optik lens grupları, termal kamera modülleri ve gözetleme ünitelerinin son kalite kontrol süreçlerinde görsel kusur tespiti, insan döngülü (Human-in-the-Loop) doğrulama ve ERP uyumlu dijital kayıt oluşturma amacıyla geliştirilmiş bir PoC (Proof of Concept) uygulamasıdır.
 
 ## Mimari ve Teknoloji Yığını
-- **Backend:** Python 3.11, FastAPI, Uvicorn
+- **Backend:** Python 3.13, FastAPI, Uvicorn
 - **Yapay Zeka Motoru:** Google Gemini Vision API (`gemini-2.5-flash` birincil, `gemini-2.0-flash` yedekli yapılandırılmış JSON şema çıktısı)
 - **Veritabanı & Raporlama:** SQLite (`qc_inspections.db`) ve tek tıkla CSV / ERP dışa aktarma
 - **Frontend:** FastAPI üzerinden sunulan hafif HTML5 / CSS3 / Vanilla JS operatör arayüzü
